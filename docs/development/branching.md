@@ -2,6 +2,8 @@
 
 `main` is the stable integration branch. It should contain the product documents, architecture baseline, generated Dataverse client, shared domain constants, and feature boundaries that new work branches from.
 
+Use `docs/development/task-breakdown.md` to pick a task, branch name, target folder, and acceptance checklist before starting implementation.
+
 ## Branch naming
 
 Use short names that include the module and user story when possible:

@@ -8,6 +8,7 @@ React, TypeScript, Vite, and Power Apps Code Apps project for the Library Manage
 - User stories: `docs/product/User Stories.md`
 - Source architecture: `docs/architecture/feature-structure.md`
 - Branching guide: `docs/development/branching.md`
+- Dev task breakdown: `docs/development/task-breakdown.md`
 
 ## Source layout
 
