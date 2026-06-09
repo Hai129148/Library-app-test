@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "appId": null,
+  "appDisplayName": "App test playwright agent",
+  "region": "prod",
+  "environmentId": "6061c117-5ce7-e349-abed-5a92416f7d81",
+  "description": " ",
+  "buildPath": "./dist",
+  "buildEntryPoint": "index.html",
+  "localAppUrl": "http://localhost:3000",
+  "logoPath": "Default",
+  "connectionReferences": {},
+  "databaseReferences": {
+    "default.cds": {
+      "dataSources": {
+        "contacts": {
+          "entitySetName": "contacts",
+          "logicalName": "contact"
+        },
+        "users": {
+          "entitySetName": "systemusers",
+          "logicalName": "systemuser"
+        },
+        "books": {
+          "entitySetName": "cr_books",
+          "logicalName": "cr_book"
+        },
+        "authors": {
+          "entitySetName": "cr_authors",
+          "logicalName": "cr_author"
+        },
+        "categories": {
+          "entitySetName": "cr_categories",
+          "logicalName": "cr_category"
+        },
+        "bookcopies": {
+          "entitySetName": "cr_bookcopies",
+          "logicalName": "cr_bookcopy"
+        },
+        "appcredentials": {
+          "entitySetName": "cr_appcredentials",
+          "logicalName": "cr_appcredential"
+        },
+        "borrowrecords": {
+          "entitySetName": "cr_borrowrecords",
+          "logicalName": "cr_borrowrecord"
+        }
+      },
+      "environmentVariableName": ""
+    }
+  }
+}
