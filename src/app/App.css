@@ -99,6 +99,81 @@
   margin-top: 10px;
 }
 
+.auth-overview,
+.login-form {
+  display: grid;
+  gap: 18px;
+}
+
+.login-form {
+  max-width: 420px;
+}
+
+.form-field {
+  display: grid;
+  gap: 8px;
+}
+
+.form-field__label {
+  color: #344054;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.form-field__input {
+  border: 1px solid #b8c0cc;
+  border-radius: 6px;
+  color: #1d2733;
+  font: inherit;
+  min-height: 44px;
+  padding: 10px 12px;
+}
+
+.form-field__input:focus {
+  border-color: #175cd3;
+  box-shadow: 0 0 0 3px #d1e9ff;
+  outline: 0;
+}
+
+.form-field__input[aria-invalid='true'] {
+  border-color: #d92d20;
+}
+
+.form-field__error {
+  color: #b42318;
+  font-size: 0.88rem;
+}
+
+.primary-button {
+  align-items: center;
+  background: #175cd3;
+  border: 1px solid #175cd3;
+  border-radius: 6px;
+  color: #ffffff;
+  cursor: pointer;
+  display: inline-flex;
+  font: inherit;
+  font-weight: 700;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 16px;
+}
+
+.primary-button:disabled {
+  background: #98a2b3;
+  border-color: #98a2b3;
+  cursor: not-allowed;
+}
+
+.auth-overview__status {
+  background: #f2f4f7;
+  border: 1px solid #d9dee7;
+  border-radius: 6px;
+  color: #475467;
+  max-width: 420px;
+  padding: 12px;
+}
+
 @media (max-width: 760px) {
   .app-shell {
     grid-template-columns: 1fr;
